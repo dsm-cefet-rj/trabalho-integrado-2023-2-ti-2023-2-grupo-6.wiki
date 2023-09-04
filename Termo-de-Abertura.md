@@ -44,15 +44,13 @@ O projeto E-STUD visa atender às necessidades dos estudantes do CEFET/RJ estabe
 ## Objetivos Mensuráveis do Projeto e Critérios de Sucesso Relacionados
 
 - O objetivo da plataforma E-STUD é, através da disponibilização de um sistema WEB, facilitar o encontro de estudantes que desejam aprimorar seus estudos com trilhas de aprendizado para desenvolvimento. 
-- O site servirá como uma forma de solução para as complexidades do aprendizado tradicional, como horários rígidos, localidades distantes e trilhas de conhecimento desorganizadas.
-- O critério de sucesso será alcançado se houver cumprimento do cronograma e dos requisitos especificados conforme planejados, como também a adoção da plataforma pela maioridade dos alunos, monitores e professores do CEFET/RJ. 
+- Reduzir complexidades do aprendizado tradicional, como horários rígidos, localidades distantes e trilhas de conhecimento desorganizadas.
 
 
 ## Requisitos de Alto Nível
 
 - O site deverá permitir que os estudantes pesquisem e encontrem monitores e professores com base nas informações fornecidas, como áreas de interesse, especialidades e disponibilidade.
-- O site deverá possuir uma interface intuitiva para todos seus usuários, de forma com que seja facil atualizar dados pessoas ou aulas a qualquer momento.
-- O sistema de agendamento de aulas deverá ser eficiente, de forma com que não ocorram obstáculos na gestão do cronograma de um usuário.
+- O site deverá possuir uma interface simples para todos seus usuários, de forma com que seja facil atualizar dados pessoas ou aulas a qualquer momento.
 
 ## Descrição de Projeto de Alto Nível, Limites e Entregáveis Principais
 
@@ -96,4 +94,5 @@ Por estar se tratando de trabalhos desenvolvidos por alunos matriculados nas mat
 
 ## Critérios de Saída do Projeto
 
-- O projeto será considerado finalizado quando todos os itens propostos pelos Requisitos de Aprovação do Projeto forem garantidos. Vale também ressaltar que o projeto só poderá ser utilizado pelos usuários após todos os testes adequados forem efetivados corretamente. 
+- O projeto será considerado encerrado quando todos os itens propostos pelos Requisitos de Aprovação do Projeto forem garantidos e testes adequados forem efetivados corretamente. 
+- Além disso, o projeto também poderá ser considerado encerrado caso ocorra desistência das equipes de gerenciamento e desenvolvimento como um todo.
