@@ -67,7 +67,7 @@ Por estar se tratando de trabalhos desenvolvidos por alunos matriculados nas mat
 | Prototipagem      | Equipe de Desenvolvimento            | 28/08/2023       |
 | Entrega Front-end | Equipe de Desenvolvimento            | 26/09/2023       |
 | Entrega Back-end  | Equipe de Desenvolvimento            | 05/12/2023       |
-| Período de Testes | Equipe de Gestão / Quality Assurance | 12/11/2023       |
+| Período de Testes | Equipe de Gestão / Quality Assurance | 12/12/2023       |
 | Entrega Final     | Equipe de Desenvolvimento            | 19/12/2023       |
 
 
