@@ -72,10 +72,20 @@ Por estar se tratando de trabalhos desenvolvidos por alunos matriculados nas mat
 
 
 ## Recursos Financeiros Pré-aprovados
-![](https://hackmd.io/_uploads/r1lwadYpn.png)
+* O Custo de mão de obra para desenvolvimento do projeto foi considerado um salário R$ 17,00 para desenvolvedor e gerente.
 
-![](https://hackmd.io/_uploads/rJTaF_Y62.png)
+* O lucro do projeto foi baseado em um valor de R$7,00 por aluno cadastrado no sistema. O churn rate recebeu a porcentagem de 0% pois o numero de alunos ingressando a cada 6 periodos e sempre maior que o numero de alunos deixando a instituiçao.
 
+* Foi considerado um valor de 20 alunos novos para cada curso a cada 7 meses, com um total de 14 cursos, o numero total de alunos ingressando seria 280.
+
+
+![](https://hackmd.io/_uploads/H1qy23G0h.png)
+
+![](https://hackmd.io/_uploads/S1VLRhG0n.png)
+
+![](https://hackmd.io/_uploads/BJRJa3z0n.png)
+
+![](https://hackmd.io/_uploads/B1280hzCh.png)
 
 ## Lista dos Principais Stakeholders
 
